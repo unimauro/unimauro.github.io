@@ -78,6 +78,7 @@ PROJECTS = {
         ("qhaway", "https://qhaway.org/", "fa-cube", ["live"], ["React", "FastAPI", "PostgreSQL", "OLAP"]),
         ("inti", "https://unimauro.github.io/proyecto-inti/", "fa-sun", ["new"], ["Vanilla JS", "Chart.js", "Leaflet"]),
         ("petroperu", "https://unimauro.github.io/petroperu-analytics/", "fa-oil-well", ["new"], ["React", "TypeScript", "ECharts", "Python"]),
+        ("agendapais", "https://unimauro.github.io/agenda-pais/", "fa-route", ["new", "live"], ["Python", "SVG", "Agentes IA"]),
         ("agendatech", "https://unimauro.github.io/agenda-legislativa-tech/", "fa-scale-balanced", ["new", "live"], ["Python", "ReportLab", "Chart.js"]),
         ("congreso", "https://unimauro.github.io/congreso-abierto-peru/", "fa-landmark", ["new"], ["Python", "Playwright", "Chart.js"]),
         ("finanzas", "https://unimauro.github.io/unimaurox-peru-finanzas-publicas/", "fa-landmark", ["live"], ["React", "D3", "Recharts"]),
