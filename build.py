@@ -49,6 +49,7 @@ PROJECTS = {
         ("modelo", "https://unimauro.github.io/modelo-predictivo-uni/", "fa-chart-line", ["new"], ["Machine Learning", "Reveal.js", "Chart.js"]),
     ],
     "peru": [
+        ("ley2027", "https://unimauro.github.io/ley-presupuesto-2027/", "fa-scale-balanced", ["new", "live"], ["Ley de Presupuesto 2027", "Audio", "PDF", "Datos abiertos"]),
         ("lecturas", "https://unimauro.github.io/lecturas-peru/", "fa-book", ["new", "live"], ["ENL 2022 INEI", "PISA", "Datos abiertos"]),
         ("tiempo", "https://unimauro.github.io/tiempo-peru/", "fa-clock", ["new", "live"], ["ENUT 2024 INEI", "Simulador", "Género"]),
         ("pisa", "https://unimauro.github.io/impacto-pisa/", "fa-shoe-prints", ["new", "live"], ["React", "Leaflet", "ECharts", "INGEMMET/OEFA/SINADEF/ENLA", "PISA 2000–2025", "IA"]),
@@ -676,6 +677,7 @@ def write_sitemap():
         "/observatorio-defensa-interior/", "/observatorio-poder-economico/", "/peru-transparente/",
         "/peru-prevencion-riesgos/", "/lecturas-peru/", "/tiempo-peru/", "/unimaurox-peru-finanzas-publicas/", "/unimaurox-colegios/",
         "/unimaurox-separaciones-denuncias/", "/unimaurox-vuelos-internacionales/",
+        "/ley-presupuesto-2027/",
         "/agentflow-ai/", "/agente-uni-demo/", "/modelo-predictivo-uni/", "/libelula/", "/panchita/",
     ]
     for p in project_pages:
