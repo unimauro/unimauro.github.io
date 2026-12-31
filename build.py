@@ -29,7 +29,7 @@ def url_for(loc):
 
 
 # ----- Estructura (no depende del idioma) -----
-SEC_ICON = {"ia": "fa-robot", "peru": "fa-landmark", "mundo": "fa-globe",
+SEC_ICON = {"pred2027": "fa-chart-simple", "ia": "fa-robot", "peru": "fa-landmark", "mundo": "fa-globe",
             "ninos": "fa-child", "docencia": "fa-chalkboard-user",
             "oss": "fa-code-branch", "stack": "fa-laptop-code",
             "libros": "fa-book-open", "blog": "fa-feather-pointed", "videos": "fa-video"}
@@ -49,6 +49,11 @@ PROJECTS = {
         ("modelo", "https://unimauro.github.io/modelo-predictivo-uni/", "fa-chart-line", ["new"], ["Machine Learning", "Reveal.js", "Chart.js"]),
     ],
     "peru": [
+        ("obrasparalizadas", "https://unimauro.github.io/obras-paralizadas/", "fa-helmet-safety", ["new", "live"], ["Contraloría", "Mapa", "Explorador", "Datos abiertos"]),
+        ("dengue", "https://unimauro.github.io/dengue-peru/", "fa-mosquito", ["new", "live"], ["CDC-Minsa", "Mapa", "Alertas", "Datos abiertos"]),
+        ("nino2046", "https://unimauro.github.io/nino-2046/", "fa-water", ["new", "live"], ["HadISST", "NOAA", "Simulador", "Escenarios"]),
+        ("datosexpuestos", "https://unimauro.github.io/datos-expuestos-peru/", "fa-user-secret", ["new", "live"], ["Ciberseguridad", "Ransomware", "Fuentes por caso"]),
+        ("presuniv", "https://unimauro.github.io/presupuesto-universidades/", "fa-coins", ["new", "live"], ["MEF", "PIA/PIM/Devengado", "Presupuesto 2027"]),
         ("ley2027", "https://unimauro.github.io/ley-presupuesto-2027/", "fa-scale-balanced", ["new", "live"], ["Ley de Presupuesto 2027", "Audio", "PDF", "Datos abiertos"]),
         ("lecturas", "https://unimauro.github.io/lecturas-peru/", "fa-book", ["new", "live"], ["ENL 2022 INEI", "PISA", "Datos abiertos"]),
         ("tiempo", "https://unimauro.github.io/tiempo-peru/", "fa-clock", ["new", "live"], ["ENUT 2024 INEI", "Simulador", "Género"]),
@@ -75,7 +80,7 @@ PROJECTS = {
         ("transparente", "https://unimauro.github.io/peru-transparente/", "fa-magnifying-glass-chart", ["new"], ["React", "Python", "FastAPI", "Datos abiertos"]),
         ("ambiental", "https://unimauro.github.io/observatorio-ambiental-peruano/", "fa-tree", ["new"], ["React", "Vite", "Leaflet", "Python"]),
         ("universidades", "https://unimauro.github.io/universidades-peru/", "fa-graduation-cap", ["new"], ["OpenAlex", "Chart.js", "Leaflet", "Python"]),
-        ("plan2050", "https://unimauro.github.io/plan-peru-2050/", "fa-diagram-project", ["new"], ["JavaScript", "GitHub Pages"]),
+        ("plan2050", "https://planperu2050.pe/", "fa-diagram-project", ["new"], ["JavaScript", "GitHub Pages"]),
         ("qhaway", "https://qhaway.org/", "fa-cube", ["live"], ["React", "FastAPI", "PostgreSQL", "OLAP"]),
         ("inti", "https://unimauro.github.io/proyecto-inti/", "fa-sun", ["new"], ["Vanilla JS", "Chart.js", "Leaflet"]),
         ("petroperu", "https://unimauro.github.io/petroperu-analytics/", "fa-oil-well", ["new"], ["React", "TypeScript", "ECharts", "Python"]),
@@ -127,7 +132,12 @@ PROJECTS = {
         ("blog", "https://unimauro.blogspot.com/", "fa-blog", [], ["Blog"]),
     ],
 }
-SECTION_ORDER = ["ia", "peru", "mundo", "ninos", "docencia", "oss", "blog"]
+# Fuentes del programa "Predicciones 2027": reutiliza tarjetas ya definidas arriba.
+_BY_KEY = {p[0]: p for ps in PROJECTS.values() for p in ps}
+PROJECTS["pred2027"] = [_BY_KEY[k] for k in (
+    "nino2046", "obrasparalizadas", "dengue", "mortalidad", "qhawaydash",
+    "datosexpuestos", "obsuni", "presuniv", "ley2027", "plan2050")]
+SECTION_ORDER = ["pred2027", "ia", "peru", "mundo", "ninos", "docencia", "oss", "blog"]
 
 STACK = ["Python", "Go", "TypeScript", "Ruby", "Rust", "C++", "Java", "React",
          "Node.js", "Docker", "PostgreSQL", "MongoDB", "GenAI", "LLMs", "ML/AI", "DevOps", "Cloud"]
@@ -139,7 +149,7 @@ BOOKS = [
 
 VIDEOS = ["frEeKwgFm0I", "hNKXu6Q8GE4", "mHX1f-W-5as", "8Kf0i_j_yeo", "lcteoKvYcCY", "jBjjqzg6uJM"]
 
-LASTMOD = "2026-09-01"
+LASTMOD = "2026-12-30"
 
 SAMEAS = [
     "https://github.com/unimauro",
@@ -677,7 +687,8 @@ def write_sitemap():
         "/observatorio-defensa-interior/", "/observatorio-poder-economico/", "/peru-transparente/",
         "/peru-prevencion-riesgos/", "/lecturas-peru/", "/tiempo-peru/", "/unimaurox-peru-finanzas-publicas/", "/unimaurox-colegios/",
         "/unimaurox-separaciones-denuncias/", "/unimaurox-vuelos-internacionales/",
-        "/ley-presupuesto-2027/",
+        "/ley-presupuesto-2027/", "/obras-paralizadas/", "/dengue-peru/", "/mortalidad-peru/", "/nino-2046/",
+        "/datos-expuestos-peru/", "/presupuesto-universidades/",
         "/agentflow-ai/", "/agente-uni-demo/", "/modelo-predictivo-uni/", "/libelula/", "/panchita/",
     ]
     for p in project_pages:

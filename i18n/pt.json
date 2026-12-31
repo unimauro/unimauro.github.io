@@ -113,5 +113,18 @@
   "t_agendatech": "Agenda Legislativa Tech Peru 2026–2031 ⚖️",
   "d_agendatech": "128 propostas de lei em tecnologia (IA, cibersegurança, governo digital, conectividade, startups, talento) com articulado, custo-benefício e fontes, prontas para as comissões do Congresso peruano e alinhadas ao Plano Peru 2050.",
   "t_ley2027": "A Lei Orçamentária 2027 do Peru em 2 minutos",
-  "d_ley2027": "Resumo executivo do parecer da Lei Orçamentária 2027 do Peru (PEN 266,5 bilhões): quem gasta, orçamento top-down, itens principais e Camisea. Com áudio e PDF."
+  "d_ley2027": "Resumo executivo do parecer da Lei Orçamentária 2027 do Peru (PEN 266,5 bilhões): quem gasta, orçamento top-down, itens principais e Camisea. Com áudio e PDF.",
+  "nav_pred2027": "🔮 O futuro em dados",
+  "sec_pred2027_t": "Os dados que apontam o futuro",
+  "sec_pred2027_s": "Dez painéis para discutir o que vem em 2027. São as fontes do programa do Willakuy Channel de 30 de dezembro de 2026.",
+  "t_obrasparalizadas": "Obras Paralisadas do Peru",
+  "d_obrasparalizadas": "As obras públicas paralisadas segundo a Controladoria: mapa, causas, busca por região e marcação de obras ligadas ao El Niño.",
+  "t_dengue": "Dengue Peru",
+  "d_dengue": "Acompanhamento do surto de dengue com dados do CDC-Minsa: casos por semana, mapa, alertas e prevenção.",
+  "t_nino2046": "Com que frequência o El Niño volta?",
+  "d_nino2046": "Os eventos El Niño desde 1870 e um simulador de cenários futuros. São cenários, não previsões.",
+  "t_datosexpuestos": "Dados Expostos Peru",
+  "d_datosexpuestos": "Vazamentos, quedas e ransomware que afetam a população peruana. Cada caso indica se está confirmado, não verificado ou negado.",
+  "t_presuniv": "Orçamento das Universidades Públicas",
+  "d_presuniv": "Quanto recebem e executam as universidades públicas do Peru, com série histórica e orçamento 2027."
 }

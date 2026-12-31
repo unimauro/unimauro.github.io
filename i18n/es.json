@@ -218,5 +218,18 @@
   "t_agendatech": "Agenda Legislativa Tech 2026–2031 ⚖️",
   "d_agendatech": "128 propuestas de ley en tecnología (IA, ciberseguridad, gobierno digital, conectividad, startups, talento) con articulado, costo-beneficio y fuentes, listas para comisión en el Congreso bicameral y alineadas al Plan Perú 2050. PDF y Word por propuesta.",
   "t_ley2027": "Ley de Presupuesto 2027 en 2 minutos",
-  "d_ley2027": "Resumen ejecutivo del dictamen de la Ley de Presupuesto del Perú 2027 (S/ 266 506 millones): quién gasta, top-down, partidas clave y Camisea. Con audio y PDF."
+  "d_ley2027": "Resumen ejecutivo del dictamen de la Ley de Presupuesto del Perú 2027 (S/ 266 506 millones): quién gasta, top-down, partidas clave y Camisea. Con audio y PDF.",
+  "nav_pred2027": "🔮 El futuro en datos",
+  "sec_pred2027_t": "Aquí, los datos que pronostican el futuro",
+  "sec_pred2027_s": "Diez tableros para discutir lo que viene en 2027. Son las fuentes del programa de Willakuy Channel del 30 de diciembre de 2026.",
+  "t_obrasparalizadas": "Obras Paralizadas del Perú",
+  "d_obrasparalizadas": "Las obras públicas paralizadas según la Contraloría: mapa, causas, explorador por región y etiqueta de obras vinculadas a El Niño.",
+  "t_dengue": "Dengue Perú",
+  "d_dengue": "Seguimiento del brote de dengue con datos del CDC-Minsa: casos por semana, mapa, alertas y prevención.",
+  "t_nino2046": "¿Cada cuánto vuelve El Niño?",
+  "d_nino2046": "Los eventos El Niño desde 1870 y un simulador de escenarios futuros. Son escenarios, no pronósticos.",
+  "t_datosexpuestos": "Datos Expuestos Perú",
+  "d_datosexpuestos": "Filtraciones, caídas y ransomware que afectan a ciudadanos peruanos. Cada caso indica si está confirmado, sin verificar o negado.",
+  "t_presuniv": "Presupuesto de las Universidades Públicas",
+  "d_presuniv": "Cuánto reciben y ejecutan las universidades públicas del Perú, con serie histórica y presupuesto 2027."
 }

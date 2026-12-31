@@ -156,5 +156,18 @@
   "t_agendatech": "Tech Legislative Agenda Peru 2026–2031 ⚖️",
   "d_agendatech": "128 draft technology bills (AI, cybersecurity, digital government, connectivity, startups, talent) with full articles, cost-benefit analysis and sources, ready for committee debate in Peru's bicameral Congress and aligned with Plan Perú 2050. PDF and Word per bill.",
   "t_ley2027": "Peru's 2027 Budget Law in 2 minutes",
-  "d_ley2027": "Executive summary of the committee report on Peru's 2027 Public Budget Law (PEN 266.5 billion): who spends, top-down budgeting, key items and Camisea. With audio and PDF."
+  "d_ley2027": "Executive summary of the committee report on Peru's 2027 Public Budget Law (PEN 266.5 billion): who spends, top-down budgeting, key items and Camisea. With audio and PDF.",
+  "nav_pred2027": "🔮 The future in data",
+  "sec_pred2027_t": "The data that points to the future",
+  "sec_pred2027_s": "Ten dashboards to discuss what is coming in 2027. They are the sources for the Willakuy Channel show of December 30, 2026.",
+  "t_obrasparalizadas": "Peru's Stalled Public Works",
+  "d_obrasparalizadas": "Stalled public works according to Peru's Comptroller: map, causes, regional explorer and a tag for works linked to El Niño.",
+  "t_dengue": "Dengue Peru",
+  "d_dengue": "Tracking the dengue outbreak with CDC-Minsa data: weekly cases, map, alerts and prevention.",
+  "t_nino2046": "How often does El Niño return?",
+  "d_nino2046": "El Niño events since 1870 and a simulator of future scenarios. These are scenarios, not forecasts.",
+  "t_datosexpuestos": "Exposed Data Peru",
+  "d_datosexpuestos": "Leaks, outages and ransomware affecting people in Peru. Each case is marked as confirmed, unverified or denied.",
+  "t_presuniv": "Public University Budgets",
+  "d_presuniv": "How much Peru's public universities receive and spend, with historical series and the 2027 budget."
 }
