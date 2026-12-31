@@ -453,7 +453,7 @@ def render(loc, S):
           return 'en';
         }
         var target=pick();
-        if(target!=='es'){ location.replace('/'+target+'/'); }
+        if(target!=='es' && !location.hash){ location.replace('/'+target+'/'); }
       }catch(e){}
     })();
     </script>
