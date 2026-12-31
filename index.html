@@ -257,6 +257,13 @@
         .project::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--accent2)); opacity: 0; transition: opacity 0.25s ease; }
         .project:hover { background: var(--surface-h); border-color: var(--border-h); transform: translateY(-3px); box-shadow: 0 12px 28px var(--shadow); }
         .project:hover::before { opacity: 1; }
+        .project.cover { padding: 0; gap: 0; }
+        .cover img { width: 100%; height: auto; aspect-ratio: 1200/630; object-fit: cover; display: block; background: var(--surface-h); }
+        .cover-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; padding: 0.8rem 0.9rem; flex: 1; }
+        .cover-bar span { font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: var(--text); }
+        .cover-bar b { flex: none; font-size: 0.82rem; color: #fff; background: #2563eb; border-radius: 999px; padding: 0.4rem 0.8rem; white-space: nowrap; }
+        .project.cover:hover b { background: #1d4ed8; }
+        .project.cover:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
         .project-title { font-size: 1.05rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; color: var(--text); }
         .project-title i { color: var(--accent); font-size: 0.9rem; }
         .project-desc { font-size: 0.85rem; color: var(--soft); flex: 1; }
@@ -377,55 +384,45 @@
         <h2 id="pred2027"><i class="fas fa-chart-simple"></i> Aquí, los datos que pronostican el futuro</h2>
         <p class="sec-sub">Diez tableros para discutir lo que viene en 2027. Son las fuentes del programa de Willakuy Channel del 30 de diciembre de 2026.</p>
         <div class="projects">
-            <a href="https://unimauro.github.io/nino-2046/" class="project" data-search="¿cada cuánto vuelve el niño? los eventos el niño desde 1870 y un simulador de escenarios futuros. son escenarios, no pronósticos. hadisst noaa simulador escenarios" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-water"></i> ¿Cada cuánto vuelve El Niño?</div>
-                <div class="project-desc">Los eventos El Niño desde 1870 y un simulador de escenarios futuros. Son escenarios, no pronósticos.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">HadISST</span><span class="project-badge">NOAA</span><span class="project-badge">Simulador</span><span class="project-badge">Escenarios</span></div>
+            <a href="https://unimauro.github.io/nino-2046/" class="project cover" data-search="¿cada cuánto vuelve el niño? los eventos el niño desde 1870 y un simulador de escenarios futuros. son escenarios, no pronósticos. hadisst noaa simulador escenarios" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/nino-2046/img/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>¿Cada cuánto vuelve El Niño?</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/obras-paralizadas/" class="project" data-search="obras paralizadas del perú las obras públicas paralizadas según la contraloría: mapa, causas, explorador por región y etiqueta de obras vinculadas a el niño. contraloría mapa explorador datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-helmet-safety"></i> Obras Paralizadas del Perú</div>
-                <div class="project-desc">Las obras públicas paralizadas según la Contraloría: mapa, causas, explorador por región y etiqueta de obras vinculadas a El Niño.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">Contraloría</span><span class="project-badge">Mapa</span><span class="project-badge">Explorador</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/obras-paralizadas/" class="project cover" data-search="obras paralizadas del perú las obras públicas paralizadas según la contraloría: mapa, causas, explorador por región y etiqueta de obras vinculadas a el niño. contraloría mapa explorador datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/obras-paralizadas/assets/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Obras Paralizadas del Perú</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/dengue-peru/" class="project" data-search="dengue perú seguimiento del brote de dengue con datos del cdc-minsa: casos por semana, mapa, alertas y prevención. cdc-minsa mapa alertas datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-mosquito"></i> Dengue Perú</div>
-                <div class="project-desc">Seguimiento del brote de dengue con datos del CDC-Minsa: casos por semana, mapa, alertas y prevención.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">CDC-Minsa</span><span class="project-badge">Mapa</span><span class="project-badge">Alertas</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/dengue-peru/" class="project cover" data-search="dengue perú seguimiento del brote de dengue con datos del cdc-minsa: casos por semana, mapa, alertas y prevención. cdc-minsa mapa alertas datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/dengue-peru/img/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Dengue Perú</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/mortalidad-peru/" class="project" data-search="¿de qué morimos en el perú? 🕯️ observatorio de mortalidad del perú con sinadef datos abiertos (2017–2026, ~1.58m certificados) y tasas estandarizadas por población inei: semáforo, pirámide desagregable por enfermedad y sexo, evolución mensual y mapa por departamento. anti-overclaiming: solo cifras oficiales. sinadef 1.58m certificados echarts datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-heart-pulse"></i> ¿De qué morimos en el Perú? 🕯️</div>
-                <div class="project-desc">Observatorio de mortalidad del Perú con SINADEF Datos Abiertos (2017–2026, ~1.58M certificados) y tasas estandarizadas por población INEI: semáforo, pirámide desagregable por enfermedad y sexo, evolución mensual y mapa por departamento. Anti-overclaiming: solo cifras oficiales.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">SINADEF</span><span class="project-badge">1.58M certificados</span><span class="project-badge">ECharts</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/mortalidad-peru/" class="project cover" data-search="¿de qué morimos en el perú? 🕯️ observatorio de mortalidad del perú con sinadef datos abiertos (2017–2026, ~1.58m certificados) y tasas estandarizadas por población inei: semáforo, pirámide desagregable por enfermedad y sexo, evolución mensual y mapa por departamento. anti-overclaiming: solo cifras oficiales. sinadef 1.58m certificados echarts datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/mortalidad-peru/assets/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>¿De qué morimos en el Perú? 🕯️</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/qhaway-dashboard/" class="project" data-search="qhaway · dashboard del presupuesto 🧊 tablero interactivo del presupuesto público del perú a nivel distrital (siaf-mef): explorador olap por año, sector y territorio, con datos oficiales. react siaf-mef echarts olap" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-cubes"></i> Qhaway · Dashboard del Presupuesto 🧊</div>
-                <div class="project-desc">Tablero interactivo del presupuesto público del Perú a nivel distrital (SIAF-MEF): explorador OLAP por año, sector y territorio, con datos oficiales.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge">React</span><span class="project-badge">SIAF-MEF</span><span class="project-badge">ECharts</span><span class="project-badge">OLAP</span></div>
+            <a href="https://unimauro.github.io/qhaway-dashboard/" class="project cover" data-search="qhaway · dashboard del presupuesto 🧊 tablero interactivo del presupuesto público del perú a nivel distrital (siaf-mef): explorador olap por año, sector y territorio, con datos oficiales. react siaf-mef echarts olap" target="_blank" rel="noopener">
+                <img src="https://qhaway.org/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Qhaway · Dashboard del Presupuesto 🧊</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/datos-expuestos-peru/" class="project" data-search="datos expuestos perú filtraciones, caídas y ransomware que afectan a ciudadanos peruanos. cada caso indica si está confirmado, sin verificar o negado. ciberseguridad ransomware fuentes por caso" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-user-secret"></i> Datos Expuestos Perú</div>
-                <div class="project-desc">Filtraciones, caídas y ransomware que afectan a ciudadanos peruanos. Cada caso indica si está confirmado, sin verificar o negado.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">Ciberseguridad</span><span class="project-badge">Ransomware</span><span class="project-badge">Fuentes por caso</span></div>
+            <a href="https://unimauro.github.io/datos-expuestos-peru/" class="project cover" data-search="datos expuestos perú filtraciones, caídas y ransomware que afectan a ciudadanos peruanos. cada caso indica si está confirmado, sin verificar o negado. ciberseguridad ransomware fuentes por caso" target="_blank" rel="noopener">
+                <img src="/img/datos-expuestos.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Datos Expuestos Perú</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/observatorio-uni/" class="project" data-search="observatorio uni 🏛️ portal ciudadano de transparencia de la universidad nacional de ingeniería: presupuesto, ejecución y datos abiertos con fuentes citadas. transparencia presupuesto datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-building-columns"></i> Observatorio UNI 🏛️</div>
-                <div class="project-desc">Portal ciudadano de transparencia de la Universidad Nacional de Ingeniería: presupuesto, ejecución y datos abiertos con fuentes citadas.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge">Transparencia</span><span class="project-badge">Presupuesto</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/observatorio-uni/" class="project cover" data-search="observatorio uni 🏛️ portal ciudadano de transparencia de la universidad nacional de ingeniería: presupuesto, ejecución y datos abiertos con fuentes citadas. transparencia presupuesto datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/observatorio-uni/assets/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Observatorio UNI 🏛️</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/presupuesto-universidades/" class="project" data-search="presupuesto de las universidades públicas cuánto reciben y ejecutan las universidades públicas del perú, con serie histórica y presupuesto 2027. mef pia/pim/devengado presupuesto 2027" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-coins"></i> Presupuesto de las Universidades Públicas</div>
-                <div class="project-desc">Cuánto reciben y ejecutan las universidades públicas del Perú, con serie histórica y presupuesto 2027.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">MEF</span><span class="project-badge">PIA/PIM/Devengado</span><span class="project-badge">Presupuesto 2027</span></div>
+            <a href="https://unimauro.github.io/presupuesto-universidades/" class="project cover" data-search="presupuesto de las universidades públicas cuánto reciben y ejecutan las universidades públicas del perú, con serie histórica y presupuesto 2027. mef pia/pim/devengado presupuesto 2027" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/presupuesto-universidades/assets/og/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Presupuesto de las Universidades Públicas</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/ley-presupuesto-2027/" class="project" data-search="ley de presupuesto 2027 en 2 minutos resumen ejecutivo del dictamen de la ley de presupuesto del perú 2027 (s/ 266 506 millones): quién gasta, top-down, partidas clave y camisea. con audio y pdf. ley de presupuesto 2027 audio pdf datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-scale-balanced"></i> Ley de Presupuesto 2027 en 2 minutos</div>
-                <div class="project-desc">Resumen ejecutivo del dictamen de la Ley de Presupuesto del Perú 2027 (S/ 266 506 millones): quién gasta, top-down, partidas clave y Camisea. Con audio y PDF.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge new">✨ live</span><span class="project-badge">Ley de Presupuesto 2027</span><span class="project-badge">Audio</span><span class="project-badge">PDF</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/ley-presupuesto-2027/" class="project cover" data-search="ley de presupuesto 2027 en 2 minutos resumen ejecutivo del dictamen de la ley de presupuesto del perú 2027 (s/ 266 506 millones): quién gasta, top-down, partidas clave y camisea. con audio y pdf. ley de presupuesto 2027 audio pdf datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/ley-presupuesto-2027/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Ley de Presupuesto 2027 en 2 minutos</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://planperu2050.pe/" class="project" data-search="plan perú 2050 🇵🇪 tablero navegable de las ~64 comisiones temáticas del cnpp/cip: objetivos, alineamiento y prospectiva del planeamiento estratégico nacional al 2050. javascript github pages" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-diagram-project"></i> Plan Perú 2050 🇵🇪</div>
-                <div class="project-desc">Tablero navegable de las ~64 Comisiones Temáticas del CNPP/CIP: objetivos, alineamiento y prospectiva del planeamiento estratégico nacional al 2050.</div>
-                <div class="project-meta"><span class="project-badge new">✨ nuevo</span><span class="project-badge">JavaScript</span><span class="project-badge">GitHub Pages</span></div>
+            <a href="https://planperu2050.pe/" class="project cover" data-search="plan perú 2050 🇵🇪 tablero navegable de las ~64 comisiones temáticas del cnpp/cip: objetivos, alineamiento y prospectiva del planeamiento estratégico nacional al 2050. javascript github pages" target="_blank" rel="noopener">
+                <img src="https://planperu2050.pe/assets/og-root.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Plan Perú 2050 🇵🇪</span><b>Abrir <i class="fas fa-arrow-right"></i></b></div>
             </a>
         </div>
         </section>

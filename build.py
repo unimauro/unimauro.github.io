@@ -214,8 +214,35 @@ def project_card(p, t):
 ''' % (url, search, icon, esc(t["t_" + key]), esc(t["d_" + key]), meta))
 
 
+# Portadas de la sección pred2027: se enlazan en vivo para que se actualicen con cada tablero.
+COVERS = {
+    "nino2046": BASE + "/nino-2046/img/og.png",
+    "obrasparalizadas": BASE + "/obras-paralizadas/assets/og.png",
+    "dengue": BASE + "/dengue-peru/img/og.png",
+    "mortalidad": BASE + "/mortalidad-peru/assets/og.png",
+    "qhawaydash": "https://qhaway.org/og.png",
+    "datosexpuestos": "/img/datos-expuestos.png",
+    "obsuni": BASE + "/observatorio-uni/assets/og.png",
+    "presuniv": BASE + "/presupuesto-universidades/assets/og/og.png",
+    "ley2027": BASE + "/ley-presupuesto-2027/og.png",
+    "plan2050": "https://planperu2050.pe/assets/og-root.png",
+}
+
+
+def cover_card(p, t):
+    key, url, icon, badges, tags = p
+    title, desc = t["t_" + key], t["d_" + key]
+    search = esc((title + " " + desc + " " + " ".join(tags)).lower())
+    return ('''            <a href="%s" class="project cover" data-search="%s" target="_blank" rel="noopener">
+                <img src="%s" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>%s</span><b>%s <i class="fas fa-arrow-right"></i></b></div>
+            </a>
+''' % (url, search, COVERS[key], esc(title), esc(t["open_board"])))
+
+
 def section_html(sid, t):
-    cards = "".join(project_card(p, t) for p in PROJECTS[sid])
+    card = cover_card if sid == "pred2027" else project_card
+    cards = "".join(card(p, t) for p in PROJECTS[sid])
     sub = ""
     if t.get("sec_%s_s" % sid):
         sub = '        <p class="sec-sub">%s</p>\n' % esc(t["sec_%s_s" % sid])
@@ -377,6 +404,13 @@ STYLE = """    <style>
         .project::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--accent2)); opacity: 0; transition: opacity 0.25s ease; }
         .project:hover { background: var(--surface-h); border-color: var(--border-h); transform: translateY(-3px); box-shadow: 0 12px 28px var(--shadow); }
         .project:hover::before { opacity: 1; }
+        .project.cover { padding: 0; gap: 0; }
+        .cover img { width: 100%; height: auto; aspect-ratio: 1200/630; object-fit: cover; display: block; background: var(--surface-h); }
+        .cover-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; padding: 0.8rem 0.9rem; flex: 1; }
+        .cover-bar span { font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: var(--text); }
+        .cover-bar b { flex: none; font-size: 0.82rem; color: #fff; background: #2563eb; border-radius: 999px; padding: 0.4rem 0.8rem; white-space: nowrap; }
+        .project.cover:hover b { background: #1d4ed8; }
+        .project.cover:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
         .project-title { font-size: 1.05rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; color: var(--text); }
         .project-title i { color: var(--accent); font-size: 0.9rem; }
         .project-desc { font-size: 0.85rem; color: var(--soft); flex: 1; }

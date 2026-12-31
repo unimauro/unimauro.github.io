@@ -237,6 +237,13 @@
         .project::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--accent2)); opacity: 0; transition: opacity 0.25s ease; }
         .project:hover { background: var(--surface-h); border-color: var(--border-h); transform: translateY(-3px); box-shadow: 0 12px 28px var(--shadow); }
         .project:hover::before { opacity: 1; }
+        .project.cover { padding: 0; gap: 0; }
+        .cover img { width: 100%; height: auto; aspect-ratio: 1200/630; object-fit: cover; display: block; background: var(--surface-h); }
+        .cover-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; padding: 0.8rem 0.9rem; flex: 1; }
+        .cover-bar span { font-weight: 700; font-size: 0.95rem; line-height: 1.25; color: var(--text); }
+        .cover-bar b { flex: none; font-size: 0.82rem; color: #fff; background: #2563eb; border-radius: 999px; padding: 0.4rem 0.8rem; white-space: nowrap; }
+        .project.cover:hover b { background: #1d4ed8; }
+        .project.cover:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
         .project-title { font-size: 1.05rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; color: var(--text); }
         .project-title i { color: var(--accent); font-size: 0.9rem; }
         .project-desc { font-size: 0.85rem; color: var(--soft); flex: 1; }
@@ -357,55 +364,45 @@
         <h2 id="pred2027"><i class="fas fa-chart-simple"></i> 预示未来的数据</h2>
         <p class="sec-sub">十个仪表板，用于讨论2027年的走向。它们是2026年12月30日 Willakuy Channel 节目的数据来源。</p>
         <div class="projects">
-            <a href="https://unimauro.github.io/nino-2046/" class="project" data-search="厄尔尼诺多久来一次？ 1870年以来的厄尔尼诺事件及未来情景模拟器。仅为情景，并非预测。 hadisst noaa simulador escenarios" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-water"></i> 厄尔尼诺多久来一次？</div>
-                <div class="project-desc">1870年以来的厄尔尼诺事件及未来情景模拟器。仅为情景，并非预测。</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">HadISST</span><span class="project-badge">NOAA</span><span class="project-badge">Simulador</span><span class="project-badge">Escenarios</span></div>
+            <a href="https://unimauro.github.io/nino-2046/" class="project cover" data-search="厄尔尼诺多久来一次？ 1870年以来的厄尔尼诺事件及未来情景模拟器。仅为情景，并非预测。 hadisst noaa simulador escenarios" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/nino-2046/img/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>厄尔尼诺多久来一次？</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/obras-paralizadas/" class="project" data-search="秘鲁停工的公共工程 根据秘鲁审计署数据整理的停工公共工程：地图、原因、按地区查询，并标注与厄尔尼诺相关的工程。 contraloría mapa explorador datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-helmet-safety"></i> 秘鲁停工的公共工程</div>
-                <div class="project-desc">根据秘鲁审计署数据整理的停工公共工程：地图、原因、按地区查询，并标注与厄尔尼诺相关的工程。</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">Contraloría</span><span class="project-badge">Mapa</span><span class="project-badge">Explorador</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/obras-paralizadas/" class="project cover" data-search="秘鲁停工的公共工程 根据秘鲁审计署数据整理的停工公共工程：地图、原因、按地区查询，并标注与厄尔尼诺相关的工程。 contraloría mapa explorador datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/obras-paralizadas/assets/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>秘鲁停工的公共工程</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/dengue-peru/" class="project" data-search="秘鲁登革热 使用 cdc-minsa 数据跟踪登革热疫情：每周病例、地图、警报与预防。 cdc-minsa mapa alertas datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-mosquito"></i> 秘鲁登革热</div>
-                <div class="project-desc">使用 CDC-Minsa 数据跟踪登革热疫情：每周病例、地图、警报与预防。</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">CDC-Minsa</span><span class="project-badge">Mapa</span><span class="project-badge">Alertas</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/dengue-peru/" class="project cover" data-search="秘鲁登革热 使用 cdc-minsa 数据跟踪登革热疫情：每周病例、地图、警报与预防。 cdc-minsa mapa alertas datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/dengue-peru/img/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>秘鲁登革热</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/mortalidad-peru/" class="project" data-search="¿de qué morimos en el perú? 🕯️ observatorio de mortalidad del perú con sinadef datos abiertos (2017–2026, ~1.58m certificados) y tasas estandarizadas por población inei: semáforo, pirámide desagregable por enfermedad y sexo, evolución mensual y mapa por departamento. anti-overclaiming: solo cifras oficiales. sinadef 1.58m certificados echarts datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-heart-pulse"></i> ¿De qué morimos en el Perú? 🕯️</div>
-                <div class="project-desc">Observatorio de mortalidad del Perú con SINADEF Datos Abiertos (2017–2026, ~1.58M certificados) y tasas estandarizadas por población INEI: semáforo, pirámide desagregable por enfermedad y sexo, evolución mensual y mapa por departamento. Anti-overclaiming: solo cifras oficiales.</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">SINADEF</span><span class="project-badge">1.58M certificados</span><span class="project-badge">ECharts</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/mortalidad-peru/" class="project cover" data-search="¿de qué morimos en el perú? 🕯️ observatorio de mortalidad del perú con sinadef datos abiertos (2017–2026, ~1.58m certificados) y tasas estandarizadas por población inei: semáforo, pirámide desagregable por enfermedad y sexo, evolución mensual y mapa por departamento. anti-overclaiming: solo cifras oficiales. sinadef 1.58m certificados echarts datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/mortalidad-peru/assets/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>¿De qué morimos en el Perú? 🕯️</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/qhaway-dashboard/" class="project" data-search="qhaway · dashboard del presupuesto 🧊 tablero interactivo del presupuesto público del perú a nivel distrital (siaf-mef): explorador olap por año, sector y territorio, con datos oficiales. react siaf-mef echarts olap" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-cubes"></i> Qhaway · Dashboard del Presupuesto 🧊</div>
-                <div class="project-desc">Tablero interactivo del presupuesto público del Perú a nivel distrital (SIAF-MEF): explorador OLAP por año, sector y territorio, con datos oficiales.</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge">React</span><span class="project-badge">SIAF-MEF</span><span class="project-badge">ECharts</span><span class="project-badge">OLAP</span></div>
+            <a href="https://unimauro.github.io/qhaway-dashboard/" class="project cover" data-search="qhaway · dashboard del presupuesto 🧊 tablero interactivo del presupuesto público del perú a nivel distrital (siaf-mef): explorador olap por año, sector y territorio, con datos oficiales. react siaf-mef echarts olap" target="_blank" rel="noopener">
+                <img src="https://qhaway.org/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Qhaway · Dashboard del Presupuesto 🧊</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/datos-expuestos-peru/" class="project" data-search="秘鲁数据泄露 影响秘鲁民众的数据泄露、服务中断和勒索软件。每个案例均注明已确认、未核实或已否认。 ciberseguridad ransomware fuentes por caso" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-user-secret"></i> 秘鲁数据泄露</div>
-                <div class="project-desc">影响秘鲁民众的数据泄露、服务中断和勒索软件。每个案例均注明已确认、未核实或已否认。</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">Ciberseguridad</span><span class="project-badge">Ransomware</span><span class="project-badge">Fuentes por caso</span></div>
+            <a href="https://unimauro.github.io/datos-expuestos-peru/" class="project cover" data-search="秘鲁数据泄露 影响秘鲁民众的数据泄露、服务中断和勒索软件。每个案例均注明已确认、未核实或已否认。 ciberseguridad ransomware fuentes por caso" target="_blank" rel="noopener">
+                <img src="/img/datos-expuestos.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>秘鲁数据泄露</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/observatorio-uni/" class="project" data-search="observatorio uni 🏛️ portal ciudadano de transparencia de la universidad nacional de ingeniería: presupuesto, ejecución y datos abiertos con fuentes citadas. transparencia presupuesto datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-building-columns"></i> Observatorio UNI 🏛️</div>
-                <div class="project-desc">Portal ciudadano de transparencia de la Universidad Nacional de Ingeniería: presupuesto, ejecución y datos abiertos con fuentes citadas.</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge">Transparencia</span><span class="project-badge">Presupuesto</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/observatorio-uni/" class="project cover" data-search="observatorio uni 🏛️ portal ciudadano de transparencia de la universidad nacional de ingeniería: presupuesto, ejecución y datos abiertos con fuentes citadas. transparencia presupuesto datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/observatorio-uni/assets/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Observatorio UNI 🏛️</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/presupuesto-universidades/" class="project" data-search="公立大学预算 秘鲁公立大学获得和执行的预算，含历史数据与2027年预算。 mef pia/pim/devengado presupuesto 2027" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-coins"></i> 公立大学预算</div>
-                <div class="project-desc">秘鲁公立大学获得和执行的预算，含历史数据与2027年预算。</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">MEF</span><span class="project-badge">PIA/PIM/Devengado</span><span class="project-badge">Presupuesto 2027</span></div>
+            <a href="https://unimauro.github.io/presupuesto-universidades/" class="project cover" data-search="公立大学预算 秘鲁公立大学获得和执行的预算，含历史数据与2027年预算。 mef pia/pim/devengado presupuesto 2027" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/presupuesto-universidades/assets/og/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>公立大学预算</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://unimauro.github.io/ley-presupuesto-2027/" class="project" data-search="两分钟读懂秘鲁2027年预算法 秘鲁2027年公共预算法委员会报告摘要（2665亿索尔）：谁在花钱、自上而下预算、主要项目与卡米西亚天然气。附音频和pdf。 ley de presupuesto 2027 audio pdf datos abiertos" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-scale-balanced"></i> 两分钟读懂秘鲁2027年预算法</div>
-                <div class="project-desc">秘鲁2027年公共预算法委员会报告摘要（2665亿索尔）：谁在花钱、自上而下预算、主要项目与卡米西亚天然气。附音频和PDF。</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge new">✨ live</span><span class="project-badge">Ley de Presupuesto 2027</span><span class="project-badge">Audio</span><span class="project-badge">PDF</span><span class="project-badge">Datos abiertos</span></div>
+            <a href="https://unimauro.github.io/ley-presupuesto-2027/" class="project cover" data-search="两分钟读懂秘鲁2027年预算法 秘鲁2027年公共预算法委员会报告摘要（2665亿索尔）：谁在花钱、自上而下预算、主要项目与卡米西亚天然气。附音频和pdf。 ley de presupuesto 2027 audio pdf datos abiertos" target="_blank" rel="noopener">
+                <img src="https://unimauro.github.io/ley-presupuesto-2027/og.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>两分钟读懂秘鲁2027年预算法</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
-            <a href="https://planperu2050.pe/" class="project" data-search="plan perú 2050 🇵🇪 tablero navegable de las ~64 comisiones temáticas del cnpp/cip: objetivos, alineamiento y prospectiva del planeamiento estratégico nacional al 2050. javascript github pages" target="_blank" rel="noopener">
-                <div class="project-title"><i class="fas fa-diagram-project"></i> Plan Perú 2050 🇵🇪</div>
-                <div class="project-desc">Tablero navegable de las ~64 Comisiones Temáticas del CNPP/CIP: objetivos, alineamiento y prospectiva del planeamiento estratégico nacional al 2050.</div>
-                <div class="project-meta"><span class="project-badge new">✨ 新</span><span class="project-badge">JavaScript</span><span class="project-badge">GitHub Pages</span></div>
+            <a href="https://planperu2050.pe/" class="project cover" data-search="plan perú 2050 🇵🇪 tablero navegable de las ~64 comisiones temáticas del cnpp/cip: objetivos, alineamiento y prospectiva del planeamiento estratégico nacional al 2050. javascript github pages" target="_blank" rel="noopener">
+                <img src="https://planperu2050.pe/assets/og-root.png" alt="" width="1200" height="630" loading="lazy">
+                <div class="cover-bar"><span>Plan Perú 2050 🇵🇪</span><b>打开 <i class="fas fa-arrow-right"></i></b></div>
             </a>
         </div>
         </section>

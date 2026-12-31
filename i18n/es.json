@@ -231,5 +231,6 @@
   "t_datosexpuestos": "Datos Expuestos Perú",
   "d_datosexpuestos": "Filtraciones, caídas y ransomware que afectan a ciudadanos peruanos. Cada caso indica si está confirmado, sin verificar o negado.",
   "t_presuniv": "Presupuesto de las Universidades Públicas",
-  "d_presuniv": "Cuánto reciben y ejecutan las universidades públicas del Perú, con serie histórica y presupuesto 2027."
+  "d_presuniv": "Cuánto reciben y ejecutan las universidades públicas del Perú, con serie histórica y presupuesto 2027.",
+  "open_board": "Abrir"
 }

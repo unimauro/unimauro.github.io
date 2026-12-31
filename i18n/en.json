@@ -169,5 +169,6 @@
   "t_datosexpuestos": "Exposed Data Peru",
   "d_datosexpuestos": "Leaks, outages and ransomware affecting people in Peru. Each case is marked as confirmed, unverified or denied.",
   "t_presuniv": "Public University Budgets",
-  "d_presuniv": "How much Peru's public universities receive and spend, with historical series and the 2027 budget."
+  "d_presuniv": "How much Peru's public universities receive and spend, with historical series and the 2027 budget.",
+  "open_board": "Open"
 }
